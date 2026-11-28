@@ -1,0 +1,52 @@
+{
+  "runs": [
+    {
+      "run": 0,
+      "f1_old": 0.8442,
+      "f1_new": 0.8452,
+      "gain": 0.001,
+      "auc_old": 0.9594,
+      "auc_new": 0.9591
+    },
+    {
+      "run": 1,
+      "f1_old": 0.8452,
+      "f1_new": 0.8436,
+      "gain": -0.0016,
+      "auc_old": 0.9594,
+      "auc_new": 0.9592
+    },
+    {
+      "run": 2,
+      "f1_old": 0.8449,
+      "f1_new": 0.8459,
+      "gain": 0.0009,
+      "auc_old": 0.9594,
+      "auc_new": 0.9592
+    },
+    {
+      "run": 3,
+      "f1_old": 0.8465,
+      "f1_new": 0.8464,
+      "gain": -0.0001,
+      "auc_old": 0.9595,
+      "auc_new": 0.9592
+    },
+    {
+      "run": 4,
+      "f1_old": 0.8458,
+      "f1_new": 0.8431,
+      "gain": -0.0027,
+      "auc_old": 0.9594,
+      "auc_new": 0.9592
+    }
+  ],
+  "mean_gain": -0.0005,
+  "runs_positive": 2,
+  "ci95": [
+    -0.0016,
+    0.0007
+  ],
+  "rule": "mean gain >= 0.0015 and >= 4 of 5 runs positive",
+  "verdict": "NO GAIN"
+}
