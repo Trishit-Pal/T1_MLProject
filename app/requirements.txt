@@ -1,0 +1,5 @@
+streamlit==1.53.1
+numpy==1.26.4
+pandas==2.3.3
+pyarrow==14.0.1
+lightgbm==4.1.0
